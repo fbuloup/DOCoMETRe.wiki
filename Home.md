@@ -1,4 +1,5 @@
 Welcome to the DOCoMETRe wiki!
+Here are links to zip versions :
 
 [Linux32](http://www.ism.univ-amu.fr/buloup/documents/DocometreProduct-linux.gtk.x86.zip)
 
