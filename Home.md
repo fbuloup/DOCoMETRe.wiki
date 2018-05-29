@@ -12,16 +12,12 @@ Plans for managing these hardwares are in development :
 * [Arduino UNO](https://store.arduino.cc/arduino-uno-rev3)
 * NI USB 6008/9
 
+If you want to install DOCoMETRe, please choose a link below :
+
+* [Linux32](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86.zip)
+* [Linux64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86_64.zip)
+* [MacOSX](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-macosx.cocoa.x86_64.zip)
+* [Win32](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-win32.win32.x86.zip)
+* [Win64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-win32.win32.x86_64.zip)
+
 More information is comming soon !
-
-Here are links to zip versions :
-
-[Linux32](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86.zip)
-
-[Linux64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86_64.zip)
-
-[MacOSX](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-macosx.cocoa.x86_64.zip)
-
-[Win32](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-win32.win32.x86.zip)
-
-[Win64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-win32.win32.x86_64.zip)
