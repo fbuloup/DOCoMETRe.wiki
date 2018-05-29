@@ -1,16 +1,16 @@
 Welcome to the DOCoMETRe wiki !
 
-DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En Temps RÉel". It is composed of a software developed in Java using [Eclipse RCP](https://wiki.eclipse.org/Rich_Client_Platform) framework and lays on several data acquisition systems. It is multiplatform and is able to handle these hardware :
+DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En Temps RÉel". It is composed of a software developed in Java using [Eclipse RCP](https://wiki.eclipse.org/Rich_Client_Platform) framework and lays on several data acquisition systems. It is multiplatform and for now is able to handle these hardwares :
 
 * [ADwin Gold](https://www.adwin.de/us/produkte/gold.html) 
 * [ADwin Gold II](https://www.adwin.de/us/produkte/goldII.html) 
 * [ADwin Pro](https://www.adwin.de/us/produkte/pro.html)
 * [ADwin Pro II](https://www.adwin.de/us/produkte/proII.html)
 
-Future plans for supporting these hardware are in development :
+Future plans for supporting these hardwares are in development :
 
-* Arduino UNO
-* NI 6008/9
+* [Arduino UNO](https://store.arduino.cc/arduino-uno-rev3)
+* NI USB 6008/9
 
 More information is comming soon !
 
