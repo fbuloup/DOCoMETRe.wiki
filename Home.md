@@ -4,8 +4,8 @@ DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En T
 
 * [ADwin Gold](https://www.adwin.de/us/produkte/gold.html) 
 * [ADwin Gold II](https://www.adwin.de/us/produkte/goldII.html) 
-* [ADwin Pro] (https://www.adwin.de/us/produkte/pro.html)
-* [ADwin Pro II] (https://www.adwin.de/us/produkte/proII.html)
+* [ADwin Pro](https://www.adwin.de/us/produkte/pro.html)
+* [ADwin Pro II](https://www.adwin.de/us/produkte/proII.html)
 
 Future plans for supporting these hardware are in development :
 
