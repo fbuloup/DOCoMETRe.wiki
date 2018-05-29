@@ -1,4 +1,6 @@
 Welcome to the DOCoMETRe wiki!
+DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En Temps RÉel"
+
 Here are links to zip versions :
 
 [Linux32](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86.zip)
