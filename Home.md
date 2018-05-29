@@ -1,5 +1,6 @@
 Welcome to the DOCoMETRe wiki!
-DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En Temps RÉel"
+
+DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En Temps RÉel". It is composed of a software developed in Java and lays on several data acquisition systems. More information is comming soon !
 
 Here are links to zip versions :
 
