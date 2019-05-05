@@ -6,11 +6,7 @@ DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En T
 * [ADwin Gold II](https://www.adwin.de/us/produkte/goldII.html) 
 * [ADwin Pro](https://www.adwin.de/us/produkte/pro.html)
 * [ADwin Pro II](https://www.adwin.de/us/produkte/proII.html)
-
-Plans for managing these hardwares are in development :
-
 * [Arduino UNO](https://store.arduino.cc/arduino-uno-rev3)
-* NI USB 6008/9
 
 If you want to install DOCoMETRe, please choose a link below :
 
