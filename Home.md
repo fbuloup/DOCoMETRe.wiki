@@ -11,3 +11,5 @@ If you want to install DOCoMETRe, please choose a link below :
 * [Linux64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86_64.zip)
 * [MacOSX](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-macosx.cocoa.x86_64.zip)
 * [Win64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-win32.win32.x86_64.zip)
+
+There is no installer : simply unzip file and copy/paste folder where you want.
