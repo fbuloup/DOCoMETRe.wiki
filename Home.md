@@ -9,7 +9,7 @@ DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En T
 If you want to install DOCoMETRe, please choose a link below :
 
 * [Linux64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86_64.zip)
-* [MacOSX](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-macosx.cocoa.x86_64.zip)
+* [MacOSX](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-macosx.cocoa.x86_64.dmg)
 * [Win64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-win32.win32.x86_64.zip)
 
 There is no installer : simply unzip downloaded file and copy/paste resulting folder where you want, but in a folder where you have all wrights.
