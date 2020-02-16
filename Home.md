@@ -6,6 +6,8 @@ DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En T
 * [ADwin Pro](https://www.adwin.de/us/produkte/pro.html) and [ADwin Pro II](https://www.adwin.de/us/produkte/proII.html)
 * [Arduino UNO](https://store.arduino.cc/arduino-uno-rev3)
 
+Teensy 4.0 support planned
+
 If you want to install DOCoMETRe, please choose a link below :
 
 * [Linux64](http://www.ism.univ-amu.fr/buloup/documents/DOCoMETRe/DocometreProduct-linux.gtk.x86_64.zip)
