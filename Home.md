@@ -1,3 +1,5 @@
+This is an old version of DOCoMETRe wiki. Please follow this [link](https://github.com/TeamICSTECHNOS/DOCoMETRe/wiki) for an up to date release.
+
 Welcome to the DOCoMETRe wiki !
 
 DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En Temps Réel". It's obviously a very bad acronym, but has the advantage to evoke a meter device ! It is composed of a multiplatform software developed in Java using [Eclipse RCP](https://wiki.eclipse.org/Rich_Client_Platform) framework and for now is able to handle these hardwares : 
