@@ -1,4 +1,4 @@
-_**This is an old version of DOCoMETRe wiki. Please follow this [link](https://github.com/TeamICSTECHNOS/DOCoMETRe/wiki) for an up to date release.**_
+_**This is an old version of DOCoMETRe wiki. Please follow this [link](https://teamicstechnos.github.io/DOCoMETRe/) for an up to date release.**_
 
 Welcome to the DOCoMETRe wiki !
 
