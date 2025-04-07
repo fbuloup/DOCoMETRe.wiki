@@ -30,7 +30,7 @@ DOCoMETRe stands for "Dispositif d'Observation et de COntrôle du Mouvement En T
 * [ADwin Pro](https://www.adwin.de/us/produkte/pro.html) and [ADwin Pro II](https://www.adwin.de/us/produkte/proII.html)
 * [Arduino UNO](https://store.arduino.cc/arduino-uno-rev3) (with support for [ADS1115](https://www.pjrc.com/store/teensy40.html), ADC 16bits - I2C)
 
-Enhanced Arduino Uno with support for [MCP4725](https://www.microchip.com/en-us/product/MCP4725) (DAC 12 bits - I2C), [Portenta Machine Control](https://store.arduino.cc/products/arduino-portenta-machine-control?selectedStore=eu) or [Teensy 4.0](https://www.pjrc.com/store/teensy40.html) support are planned.
+Enhanced Arduino Uno R3 and R with support for [MCP4725](https://www.microchip.com/en-us/product/MCP4725) (DAC 12 bits - I2C), [Portenta Machine Control](https://store.arduino.cc/products/arduino-portenta-machine-control?selectedStore=eu) or [Teensy 4.0](https://www.pjrc.com/store/teensy40.html) support are planned.
 
 If you want to use DOCoMETRe, you must first download Java 21 or later from [AdoptOpenJDK](https://adoptopenjdk.net), [Azul](https://www.azul.com/downloads/?package=jre), [Amazon](https://docs.aws.amazon.com/corretto/index.html), [Liberica](https://bell-sw.com), [OpenJDK](https://openjdk.java.net) or [Oracle](https://www.oracle.com/fr/java/technologies/downloads/#java17).
 
