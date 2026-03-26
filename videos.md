@@ -9,3 +9,6 @@
 
 [Data processing overview](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/6.%20Aperçu%20traitement%20données.mp4) - 
 [Data processing more detailed](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/7.%20Traitement%20données.mp4)
+
+[User functions](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/8.%20Fonctions%20utilisateur.mp4)
+
