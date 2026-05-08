@@ -12,7 +12,7 @@ Videos tutorials ? It's [here](https://github.com/fbuloup/DOCoMETRe/wiki/videos)
 
 To download DOCoMETRe, please follow the link related to your platform :
 
-* [Linux64](http://139.124.68.1/buloup/documents/DOCoMETRe/DocometreLinux.zip) (tested with Ubuntu 18.04.2 LTS)
+* [Linux64](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-linux.gtk.x86_64.zip) (tested with Ubuntu 18.04.2 LTS)
 * [MacOSX - DMG file](http://139.124.68.1/buloup/documents/DOCoMETRe/DOCoMETRe.dmg)
 * [MacOSX](http://139.124.68.1/buloup/documents/DOCoMETRe/DocometreMacOS.zip)
 * [Win64](http://139.124.68.1/buloup/documents/DOCoMETRe/DocometreWindows.zip)
