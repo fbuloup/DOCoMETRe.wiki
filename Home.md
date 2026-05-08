@@ -14,8 +14,8 @@ To download DOCoMETRe, please follow the link related to your platform :
 
 * [Linux64](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-linux.gtk.x86_64.zip) (tested with Ubuntu 18.04.2 LTS)
 * [MacOSX - DMG file](http://139.124.68.1/buloup/documents/DOCoMETRe/DOCoMETRe.dmg)
-* [MacOSX](http://139.124.68.1/buloup/documents/DOCoMETRe/DocometreMacOS.zip)
-* [Win64](http://139.124.68.1/buloup/documents/DOCoMETRe/DocometreWindows.zip)
+* [MacOSX](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-macosx.cocoa.x86_64.zip)
+* [Win64](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-win32.win32.x86_64.zip)
 
 <ins>**You are using OSX ?**</ins> You could unfortunately get an error the first time you launch DOCoMETRe.
 Please read this page to get a solution : [note for OSX users](https://github.com/fbuloup/DOCoMETRe/wiki/Note-for-OSX-users).
