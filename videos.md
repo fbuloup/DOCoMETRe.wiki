@@ -1,14 +1,14 @@
 #### <ins>List of videos tutorials :</ins>
 
-[Installation](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/1.%20DOCoMETRe%20Installation.mp4) - 
-[GUI presentation](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/2.%20Présentation%20de%20l'interface.mp4) - 
-[Preferences](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/3.%20Preferences.mp4)
+[Installation](https://docometre.ism.univ-amu.fr/videos/1.%20DOCoMETRe%20Installation.mp4) - 
+[GUI presentation](https://docometre.ism.univ-amu.fr/videos/2.%20Présentation%20de%20l'interface.mp4) - 
+[Preferences](https://docometre.ism.univ-amu.fr/videos/3.%20Preferences.mp4)
 
-[Arduino - Process test](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/4.%20Arduino%20-%20Test%20Processus.mp4) - 
-[Subject/Session](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/5.%20Passation%20d'un%20sujet.mp4)
+[Arduino - Process test](https://docometre.ism.univ-amu.fr/videos/4.%20Arduino%20-%20Test%20Processus.mp4) - 
+[Subject/Session](https://docometre.ism.univ-amu.fr/videos/5.%20Passation%20d'un%20sujet.mp4)
 
-[Data processing overview](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/6.%20Aperçu%20traitement%20données.mp4) - 
-[Data processing more detailed](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/7.%20Traitement%20données.mp4)
+[Data processing overview](https://docometre.ism.univ-amu.fr/videos/6.%20Aperçu%20traitement%20données.mp4) - 
+[Data processing more detailed](https://docometre.ism.univ-amu.fr/videos/7.%20Traitement%20données.mp4)
 
-[User functions](http://139.124.68.1/buloup/documents/DOCoMETRe_VIDEOS/8.%20Fonctions%20utilisateur.mp4)
+[User functions](https://docometre.ism.univ-amu.fr/videos/8.%20Fonctions%20utilisateur.mp4)
 
