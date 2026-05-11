@@ -1,24 +1,27 @@
 Same information is available on this [web page](https://fbuloup.github.io/DOCoMETRe/).
 
+[![CeCILL-B License](https://img.shields.io/badge/Licence-CeCILL--B-brightgreen)](https://github.com/fbuloup/DOCoMETRe/blob/master/LICENCE)
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/TeamICSTECHNOS/Docometre/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/TeamICSTECHNOS/Docometre)
+
 Welcome to DOCoMETRe software !
 
 This software can be useful if you want to acquire signals based on ADwin or Arduino Uno devices. It can also be helpful to visualise and analyse acquired signals (e.g. filtering, points marking or features computation).
 
-If you need more informations on DOCoMETRe, please check this [overview](https://www.ism.univ-amu.fr/buloup/documents/documents/Overview.pdf) !
+If you need more informations on DOCoMETRe, please check this [overview](https://docometre.ism.univ-amu.fr/documents/Overview.pdf) !
 
-Need more details on installation procedure ? Follow this [link](https://www.ism.univ-amu.fr/buloup/documents/documents/Installation.pdf).
+Need more details on installation procedure ? Follow this [link](https://docometre.ism.univ-amu.fr/documents/Installation.pdf).
 
-Videos tutorials ? It's [here](https://github.com/fbuloup/DOCoMETRe/wiki/videos).
+Videos tutorials ? It's [here](https://github.com/fbuloup/DOCoMETRe/wiki/videos)
 
 To download DOCoMETRe, please follow the link related to your platform :
 
-* [Linux64](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-linux.gtk.x86_64.zip) (tested with Ubuntu 18.04.2 LTS)
+* [Linux64](https://github.com/fbuloup/docometre-release/releases/download/docometre/DocometreProduct-linux.gtk.x86_64.zip) (tested with Ubuntu 18.04.2 LTS)
 * [MacOSX - DMG file](http://139.124.68.1/buloup/documents/DOCoMETRe/DOCoMETRe.dmg)
-* [MacOSX](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-macosx.cocoa.x86_64.zip)
-* [Win64](https://github.com/fbuloup/docometre-release/releases/download/v1.0.0/DocometreProduct-win32.win32.x86_64.zip)
+* [MacOSX](https://github.com/fbuloup/docometre-release/releases/download/docometre/DocometreProduct-macosx.cocoa.x86_64.zip)
+* [Win64](https://github.com/fbuloup/docometre-release/releases/download/docometre/DocometreProduct-win32.win32.x86_64.zip)
 
 <ins>**You are using OSX ?**</ins> You could unfortunately get an error the first time you launch DOCoMETRe.
-Please read this page to get a solution : [note for OSX users](https://github.com/fbuloup/DOCoMETRe/wiki/Note-for-OSX-users).
+Please read this page to get a solution : [note for OSX users](https://github.com/fbuloup/DOCoMETRe/wiki/Note-for-OSX-Users).
 
 <ins>**Your OS is Linux GTK**</ins>, 3D charts won't work because of this [bug](https://jogamp.org/bugzilla//show_bug.cgi?id=1362). It should be resolved once Jogamp release 2.4.0 will be available.
 
@@ -36,14 +39,15 @@ If you want to use DOCoMETRe, you must first download Java 21 or later from [Ado
 
 You can find direct Oracle JDK 21 links below :
 
-* [Windows 64](http://www.ism.univ-amu.fr/buloup/documents/JAVA/jdk-21_windows-x64_bin.exe)
-* [Linux Debian 64](http://www.ism.univ-amu.fr/buloup/documents/JAVA/jdk-21_linux-x64_bin.deb)
-* [Linux RPM 64](http://www.ism.univ-amu.fr/buloup/documents/JAVA/jdk-21_linux-x64_bin.rpm)
-* [Mac OS](http://www.ism.univ-amu.fr/buloup/documents/JAVA/jdk-21_macos-x64_bin.dmg)
+* [Windows 64](https://docometre.ism.univ-amu.fr/java-releases/jdk-21_windows-x64_bin.exe)
+* [Linux Debian 64](https://docometre.ism.univ-amu.fr/java-releases/jdk-21_linux-x64_bin.deb)
+* [Linux RPM 64](https://docometre.ism.univ-amu.fr/java-releases/jdk-21_linux-x64_bin.rpm)
+* [Mac OS](https://docometre.ism.univ-amu.fr/java-releases/jdk-21_macos-x64_bin.dmg)
 
 If you want to use Python as mathengine, please use 3.10.4 version. You can find direct links below :
 
-* [Windows 64](http://www.ism.univ-amu.fr/buloup/documents/PYTHON/python-3.10.4-amd64.exe)
-* [Mac OS](http://www.ism.univ-amu.fr/buloup/documents/PYTHON/python-3.10.4-macos11.pkg)
+* [Windows 64](https://docometre.ism.univ-amu.fr/python-releases/python-3.10.4-amd64.exe)
+* [Mac OS](https://docometre.ism.univ-amu.fr/python-releases/python-3.10.4-macos11.pkg)
 
 Hope you will appreciate this software :-)
+
